@@ -2,3 +2,5 @@
 *.csv
 *.log
 /bench-out
+config.bat
+node_modules

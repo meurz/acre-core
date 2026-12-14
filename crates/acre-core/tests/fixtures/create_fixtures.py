@@ -14,6 +14,8 @@ import subprocess
 import uuid
 
 
+import utils.transport
+import utils.session
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("output", type=Path, help="Scratch directory for generated images")
 ROOT = parser.parse_args().output.resolve()
